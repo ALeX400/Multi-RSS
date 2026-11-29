@@ -5,13 +5,13 @@
     <description>RSS feed for Rust News.</description>
     <language>en-US</language>
     <generator>Multi-RSS</generator>
-    <lastBuildDate>Fri, 27 Nov 2026 00:20:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:21:59 +0000</lastBuildDate>
     <item>
       <title>Printed and Polished</title>
       <link>https://rust.facepunch.com/news/printed_and_polished/</link>
       <guid>https://rust.facepunch.com/news/printed_and_polished/</guid>
       <description><![CDATA[<link href="https://rust.facepunch.com/styles.min.css" rel="stylesheet"/>
-<div class="blog-hero">
+<div class="blog-hero" id="top">
  <div class="hero-video transition-header" style="opacity: 1; filter: blur(0px);">
   <video autoplay="" class="blog-hero-video transition-header" loop="" muted="" playsinline="">
    <source src="https://files.facepunch.com/lewis/2026/November/pp_blog_hero.mp4" type="video/mp4"/>
@@ -4242,7 +4242,7 @@
 <center>
 </center><center>]]></description>
       <content:encoded><![CDATA[<link href="https://rust.facepunch.com/styles.min.css" rel="stylesheet"/>
-<div class="blog-hero">
+<div class="blog-hero" id="top">
  <div class="hero-video transition-header" style="opacity: 1; filter: blur(0px);">
   <video autoplay="" class="blog-hero-video transition-header" loop="" muted="" playsinline="">
    <source src="https://files.facepunch.com/lewis/2026/November/pp_blog_hero.mp4" type="video/mp4"/>
@@ -8479,7 +8479,7 @@
       <link>https://rust.facepunch.com/news/halloween-2026/</link>
       <guid>https://rust.facepunch.com/news/halloween-2026/</guid>
       <description><![CDATA[<link href="https://rust.facepunch.com/styles.min.css" rel="stylesheet"/>
-<div class="blog-hero">
+<div class="blog-hero" id="top">
  <div class="hero-video transition-header" style="opacity: 1; filter: blur(0px);">
   <video autoplay="" class="blog-hero-video transition-header" loop="" muted="" playsinline="">
    <source src="https://files.facepunch.com/jen/2026/October/darkness_falls-blog-bg.mp4" type="video/mp4"/>
@@ -9210,7 +9210,7 @@
 <center>
 </center><center>]]></description>
       <content:encoded><![CDATA[<link href="https://rust.facepunch.com/styles.min.css" rel="stylesheet"/>
-<div class="blog-hero">
+<div class="blog-hero" id="top">
  <div class="hero-video transition-header" style="opacity: 1; filter: blur(0px);">
   <video autoplay="" class="blog-hero-video transition-header" loop="" muted="" playsinline="">
    <source src="https://files.facepunch.com/jen/2026/October/darkness_falls-blog-bg.mp4" type="video/mp4"/>
@@ -9947,7 +9947,7 @@
       <link>https://rust.facepunch.com/news/livestock/</link>
       <guid>https://rust.facepunch.com/news/livestock/</guid>
       <description><![CDATA[<link href="https://rust.facepunch.com/styles.min.css" rel="stylesheet"/>
-<div class="blog-hero">
+<div class="blog-hero" id="top">
  <div class="hero-video transition-header" style="opacity: 1; filter: blur(0px);">
   <video autoplay="" class="blog-hero-video transition-header" loop="" muted="" playsinline="">
    <source src="https://files.facepunch.com/lewis/2026/September/livestock_blog_bg.mp4" type="video/mp4"/>
@@ -10013,13 +10013,13 @@
         }
 </style>
 <div class="blog">
- <div class="news-section-block" id="">
+ <div class="news-section-block" id="LivestockLaunchtrailer">
   <div class="section" like-handler="LikeBlogSection" like-id="85139" targetobject="section">
    <div class="inner">
     <div class="section-header">
      <a class="editmode-link" style="text-decoration: none;">
       <div class="title" editname="Title" type="text">
-       ⠀
+       Livestock Launch trailer
       </div>
      </a>
     </div>
@@ -12098,7 +12098,7 @@
 <center>
 </center><center>]]></description>
       <content:encoded><![CDATA[<link href="https://rust.facepunch.com/styles.min.css" rel="stylesheet"/>
-<div class="blog-hero">
+<div class="blog-hero" id="top">
  <div class="hero-video transition-header" style="opacity: 1; filter: blur(0px);">
   <video autoplay="" class="blog-hero-video transition-header" loop="" muted="" playsinline="">
    <source src="https://files.facepunch.com/lewis/2026/September/livestock_blog_bg.mp4" type="video/mp4"/>
@@ -12164,13 +12164,13 @@
         }
 </style>
 <div class="blog">
- <div class="news-section-block" id="">
+ <div class="news-section-block" id="LivestockLaunchtrailer">
   <div class="section" like-handler="LikeBlogSection" like-id="85139" targetobject="section">
    <div class="inner">
     <div class="section-header">
      <a class="editmode-link" style="text-decoration: none;">
       <div class="title" editname="Title" type="text">
-       ⠀
+       Livestock Launch trailer
       </div>
      </a>
     </div>
@@ -14255,7 +14255,7 @@
       <link>https://rust.facepunch.com/news/breach-and-clear/</link>
       <guid>https://rust.facepunch.com/news/breach-and-clear/</guid>
       <description><![CDATA[<link href="https://rust.facepunch.com/styles.min.css" rel="stylesheet"/>
-<div class="blog-hero">
+<div class="blog-hero" id="top">
  <div class="hero-video transition-header" style="opacity: 1; filter: blur(0px);">
   <video autoplay="" class="blog-hero-video transition-header" loop="" muted="" playsinline="">
    <source src="https://files.facepunch.com/lewis/2026/August/Ibexbreach-and-clear_video.mp4" type="video/mp4"/>
@@ -16736,7 +16736,7 @@
 <center>
 </center><center>]]></description>
       <content:encoded><![CDATA[<link href="https://rust.facepunch.com/styles.min.css" rel="stylesheet"/>
-<div class="blog-hero">
+<div class="blog-hero" id="top">
  <div class="hero-video transition-header" style="opacity: 1; filter: blur(0px);">
   <video autoplay="" class="blog-hero-video transition-header" loop="" muted="" playsinline="">
    <source src="https://files.facepunch.com/lewis/2026/August/Ibexbreach-and-clear_video.mp4" type="video/mp4"/>
@@ -19223,7 +19223,7 @@
       <link>https://rust.facepunch.com/news/power-trip/</link>
       <guid>https://rust.facepunch.com/news/power-trip/</guid>
       <description><![CDATA[<link href="https://rust.facepunch.com/styles.min.css" rel="stylesheet"/>
-<div class="blog-hero">
+<div class="blog-hero" id="top">
  <div class="hero-video transition-header" style="opacity: 1; filter: blur(0px);">
   <video autoplay="" class="blog-hero-video transition-header" loop="" muted="" playsinline="">
    <source src="https://files.facepunch.com/lewis/2026/August/power-trip_blog.mp4" type="video/mp4"/>
@@ -21471,7 +21471,7 @@
 <center>
 </center><center>]]></description>
       <content:encoded><![CDATA[<link href="https://rust.facepunch.com/styles.min.css" rel="stylesheet"/>
-<div class="blog-hero">
+<div class="blog-hero" id="top">
  <div class="hero-video transition-header" style="opacity: 1; filter: blur(0px);">
   <video autoplay="" class="blog-hero-video transition-header" loop="" muted="" playsinline="">
    <source src="https://files.facepunch.com/lewis/2026/August/power-trip_blog.mp4" type="video/mp4"/>
