@@ -5,11 +5,11 @@
     <description>RSS feed for GameMaps L4D2 Files.</description>
     <language>en-US</language>
     <generator>Multi-RSS</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 00:28:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:27:23 +0000</lastBuildDate>
     <item>
-      <title>[ Map ] HL2 HELICOPTER (Custom Boss)</title>
-      <link>https://www.gamemaps.com/details/36841</link>
-      <guid>https://www.gamemaps.com/details/36841</guid>
+      <title>[ Mod ] bo2 hamr ak47 (AKM)</title>
+      <link>https://www.gamemaps.com/details/36857</link>
+      <guid>https://www.gamemaps.com/details/36857</guid>
       <description><![CDATA[
     
     <style>
@@ -228,7 +228,7 @@
         }
     </style>
     
-    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36841" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
+    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36857" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
     
     <div class="gm-media-label">Media</div>
     <div class="ipsSpoiler cleanSpoilerGallery" data-ipsspoiler>
@@ -239,944 +239,98 @@
             <div class="spoilerGalleryGrid">
                 
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/hl2_helicopter__custom_boss__36841_0.jpg?1796014068"
-               data-gm-gallery="gm-gallery-36841"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_0.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="0"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36841"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/hl2_helicopter__custom_boss__36841_0.jpg?1796014068" alt="GameMaps media 1" loading="lazy">
-            </a>
-            
-            </div>
-        </div>
-    </div>
-
-    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36841" hidden>
-        <button type="button" class="gmLightboxBtn gmLightboxClose" aria-label="Close">&times;</button>
-        <button type="button" class="gmLightboxBtn gmLightboxPrev" aria-label="Previous image">&#10094;</button>
-        <img class="gmLightboxImage" src="" alt="">
-        <button type="button" class="gmLightboxBtn gmLightboxNext" aria-label="Next image">&#10095;</button>
-        <div class="gmLightboxCounter">1 / 1</div>
-    </div>
-
-    
-    <script>
-    (function () {
-        if (window.__gmGalleryInitialized) {
-            return;
-        }
-        window.__gmGalleryInitialized = true;
-
-        function getOpenModal() {
-            return document.querySelector('.gmLightbox.is-open');
-        }
-
-        function getGalleryLinks(group) {
-            var allLinks = Array.prototype.slice.call(document.querySelectorAll('a[data-gm-gallery]'));
-            return allLinks.filter(function (link) {
-                return link.getAttribute('data-gm-gallery') === group;
-            });
-        }
-
-        function closeModal(modal) {
-            if (!modal) {
-                return;
-            }
-            modal.classList.remove('is-open');
-            modal.setAttribute('hidden', 'hidden');
-            var image = modal.querySelector('.gmLightboxImage');
-            if (image) {
-                image.removeAttribute('src');
-            }
-            document.documentElement.classList.remove('gmLightboxOpen');
-        }
-
-        function renderModal(modal) {
-            var links = modal.__gmLinks || [];
-            if (!links.length) {
-                return;
-            }
-
-            var index = modal.__gmIndex || 0;
-            if (index < 0) {
-                index = links.length - 1;
-            }
-            if (index >= links.length) {
-                index = 0;
-            }
-
-            modal.__gmIndex = index;
-            var activeLink = links[index];
-            var image = modal.querySelector('.gmLightboxImage');
-            var thumb = activeLink.querySelector('img');
-            var counter = modal.querySelector('.gmLightboxCounter');
-
-            if (image) {
-                image.setAttribute('src', activeLink.getAttribute('href'));
-                image.setAttribute('alt', thumb ? (thumb.getAttribute('alt') || '') : '');
-            }
-
-            if (counter) {
-                counter.textContent = (index + 1) + ' / ' + links.length;
-            }
-        }
-
-        function openModal(modal, links, startIndex) {
-            if (!modal || !links.length) {
-                return;
-            }
-            modal.__gmLinks = links;
-            modal.__gmIndex = startIndex;
-            renderModal(modal);
-            modal.removeAttribute('hidden');
-            modal.classList.add('is-open');
-            document.documentElement.classList.add('gmLightboxOpen');
-        }
-
-        function stepModal(modal, delta) {
-            if (!modal) {
-                return;
-            }
-            modal.__gmIndex = (modal.__gmIndex || 0) + delta;
-            renderModal(modal);
-        }
-
-        document.addEventListener('click', function (event) {
-            var galleryItem = event.target.closest('a[data-gm-gallery]');
-            if (galleryItem) {
-                var group = galleryItem.getAttribute('data-gm-gallery');
-                var modal = document.querySelector('.gmLightbox[data-gm-lightbox="' + group + '"]');
-                var links = getGalleryLinks(group);
-                var startIndex = parseInt(galleryItem.getAttribute('data-gm-index') || '0', 10);
-                if (modal && links.length) {
-                    event.preventDefault();
-                    openModal(modal, links, startIndex);
-                }
-                return;
-            }
-
-            var closeButton = event.target.closest('.gmLightboxClose');
-            if (closeButton) {
-                closeModal(closeButton.closest('.gmLightbox'));
-                return;
-            }
-
-            var prevButton = event.target.closest('.gmLightboxPrev');
-            if (prevButton) {
-                stepModal(prevButton.closest('.gmLightbox'), -1);
-                return;
-            }
-
-            var nextButton = event.target.closest('.gmLightboxNext');
-            if (nextButton) {
-                stepModal(nextButton.closest('.gmLightbox'), 1);
-                return;
-            }
-
-            var openModalElement = event.target.classList.contains('gmLightbox') ? event.target : null;
-            if (openModalElement) {
-                closeModal(openModalElement);
-            }
-        });
-
-        document.addEventListener('keydown', function (event) {
-            var modal = getOpenModal();
-            if (!modal) {
-                return;
-            }
-
-            if (event.key === 'Escape') {
-                closeModal(modal);
-            } else if (event.key === 'ArrowLeft') {
-                stepModal(modal, -1);
-            } else if (event.key === 'ArrowRight') {
-                stepModal(modal, 1);
-            }
-        });
-    })();
-    </script>
-    
-    
-    <div class="gm-description-text">░░░░░░░░░░░░░░░░░░░░░░░░░░░░▄▄▄░░░░░░░░░
-░░░░░░░░░░░░░░▄▄▄▄▄▄▄▄░░░░░░█████▄░░░░░░
-░░░░░░░░░▄▄█████████████▀░░▄░░▀████▄░░░░
-░░░░░░▄▄███▀▀░░▄▄▄▄▄▄░░▀░░████▄░▀████░░░
-░░░░▄███▀░▄▄██████▀▀███░░▄█▀▀░▀▀▄░▀███▄░
-░░░▄██▀░▄███▀▀▀███▄▄██░░▄██░░░░░█▄░▀███░
-░░███░▄██████████████▀░░███▄░░░▄██▄░████
-░███░▄████░█████░▀██▀░░█████████▀▀▀░░░░░
-▄██░░██████▀▀███████░░▀▀▀▀▀░░░░░░░░░░░░░
-███░██████░░░░█████░░░░░░░░░▄▄▄▄░░██░░░░
-██░░██████▄░░▄█████▄▄▄█████▀▀███░░██░░░░
-███░███▄░▀█████▀▀███████████████░░██░░░░
-███░▀██████▀████▄▄█████▄▄███▀███░▄██░░░░
-░██▄░██████▄▄██████▀▀▀█████▄▄██░░██▀░░░░
-░▀██▄░▀█▀▀████████░░░░░███████░░██▀░░░░░
-░░▀██▄░▀███████████▄░▄▄█████▀░▄██▀░░░░░░
-░░░░▀██▄░░▀███▄▄▄████████▀▀░▄███▀░░░░░░░
-░░░░░░▀███▄░░▀▀▀▀▀▀▀▀▀▀░░▄▄███▀░░░░░░░░░
-░░░░░░░░▀▀████▄▄▄▄▄▄▄▄█████▀░░░░░░░░░░░░
-░░░░░░░░░░░░░▀▀▀▀▀▀▀▀▀▀░░░░░░░░░░░░░░░░░
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-░░░░░░░█████████████████████████░░░░░░░░
-░░░░░░░█────█───█────█────█────█░░░░░░░░
-░░░░░░░█─██─██─████──███──█─██─█░░░░░░░░
-░░░░░░░█────██─███──███──██────█░░░░░░░░
-░░░░░░░█─█████─██──███──███─██─█░░░░░░░░
-░░░░░░░█─████───█────█────█─██─█░░░░░░░░
-░░░░░░░█████████████████████████░░░░░░░░
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-🄷🅅🄰🄽🄶 🄰🄻🅂🄾 🄲🄾🄽🅃🅁🄸🄱🅄🅃🄴🄳 🅃🄾 🅃🄷🄴 🄲🄾🄳🄴</div>
-    ]]></description>
-      <content:encoded><![CDATA[
-    
-    <style>
-        .gmLightboxOpen {
-            overflow: hidden;
-        }
-
-        .gm-actions {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-            margin: 0 0 12px 0;
-        }
-
-        .gm-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 38px;
-            padding: 8px 14px;
-            border-radius: 8px;
-            text-decoration: none;
-            color: #ffffff;
-            font-weight: 600;
-            font-size: 14px;
-        }
-
-        .gm-btn-article {
-            background: #1d9f61;
-        }
-
-        .gm-btn-steam {
-            background: #1d5fb5;
-        }
-
-        .gm-media-label {
-            margin: 6px 0 8px 0;
-            font-size: 14px;
-            font-weight: 600;
-            letter-spacing: .2px;
-        }
-
-        .cleanSpoilerGallery {
-            margin: 14px 0;
-            border-radius: 10px;
-            overflow: hidden;
-        }
-
-        .cleanSpoilerGallery .ipsSpoiler_header {
-            padding: 11px 14px;
-            background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
-            border: 1px solid rgba(255,255,255,.08);
-            border-bottom: 0;
-            border-radius: 10px 10px 0 0;
-        }
-
-        .cleanSpoilerGallery .ipsSpoiler_header span {
-            font-size: 13px;
-            font-weight: 600;
-            letter-spacing: .2px;
-            color: #e8e8e8;
-        }
-
-        .cleanSpoilerGallery .ipsSpoiler_contents {
-            padding: 12px;
-            background: rgba(255,255,255,.035);
-            border: 1px solid rgba(255,255,255,.08);
-            border-radius: 0 0 10px 10px;
-        }
-
-        .cleanSpoilerGallery .spoilerGalleryGrid {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            align-items: flex-start;
-        }
-
-        .cleanSpoilerGallery .spoilerGalleryItem {
-            display: inline-block;
-            overflow: hidden;
-            border-radius: 8px;
-            background: #111;
-            border: 1px solid rgba(255,255,255,.07);
-            width: 188px;
-            text-decoration: none;
-        }
-
-        .cleanSpoilerGallery .spoilerGalleryItem img {
-            width: 100%;
-            height: 112px;
-            object-fit: cover;
-            display: block;
-            border-radius: 8px;
-            transition: transform .25s ease, filter .25s ease;
-        }
-
-        .cleanSpoilerGallery .spoilerGalleryItem:hover img {
-            transform: scale(1.025);
-            filter: brightness(1.06);
-        }
-
-        .gm-description-text {
-            white-space: pre-wrap;
-            line-height: 1.6;
-            font-size: 15px;
-        }
-
-        .gm-description-text a {
-            color: #1d5fb5;
-            text-decoration: underline;
-        }
-
-        .gm-description-text a.gm-inline-steam {
-            display: inline-block;
-            margin-top: 6px;
-            padding: 3px 8px;
-            border-radius: 6px;
-            border: 1px solid #1d5fb5;
-            text-decoration: none;
-        }
-
-        .gmLightbox {
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, .86);
-            display: none;
-            align-items: center;
-            justify-content: center;
-            z-index: 2147483640;
-            padding: 20px;
-        }
-
-        .gmLightbox.is-open {
-            display: flex;
-        }
-
-        .gmLightboxImage {
-            max-width: min(92vw, 1500px);
-            max-height: 84vh;
-            border-radius: 8px;
-            object-fit: contain;
-            box-shadow: 0 12px 36px rgba(0, 0, 0, .5);
-        }
-
-        .gmLightboxBtn {
-            position: fixed;
-            border: 0;
-            background: rgba(22, 22, 22, .75);
-            color: #fff;
-            cursor: pointer;
-            border-radius: 8px;
-            font-size: 22px;
-            line-height: 1;
-            padding: 10px 12px;
-        }
-
-        .gmLightboxClose {
-            top: 16px;
-            right: 16px;
-            font-size: 28px;
-            padding: 8px 12px;
-        }
-
-        .gmLightboxPrev {
-            left: 16px;
-            top: 50%;
-            transform: translateY(-50%);
-        }
-
-        .gmLightboxNext {
-            right: 16px;
-            top: 50%;
-            transform: translateY(-50%);
-        }
-
-        .gmLightboxCounter {
-            position: fixed;
-            bottom: 16px;
-            left: 50%;
-            transform: translateX(-50%);
-            color: #fff;
-            background: rgba(18, 18, 18, .72);
-            border-radius: 999px;
-            padding: 6px 12px;
-            font-size: 12px;
-        }
-
-        @media (max-width: 640px) {
-            .cleanSpoilerGallery .spoilerGalleryItem {
-                width: calc(50% - 5px);
-            }
-
-            .cleanSpoilerGallery .spoilerGalleryItem img {
-                height: 105px;
-            }
-
-            .gm-btn {
-                width: 100%;
-            }
-
-            .gmLightboxPrev,
-            .gmLightboxNext {
-                font-size: 18px;
-                padding: 8px 10px;
-            }
-        }
-
-        @media (max-width: 420px) {
-            .cleanSpoilerGallery .spoilerGalleryItem {
-                width: 100%;
-            }
-
-            .cleanSpoilerGallery .spoilerGalleryItem img {
-                height: 150px;
-            }
-        }
-    </style>
-    
-    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36841" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
-    
-    <div class="gm-media-label">Media</div>
-    <div class="ipsSpoiler cleanSpoilerGallery" data-ipsspoiler>
-        <div class="ipsSpoiler_header">
-            <span>Media gallery</span>
-        </div>
-        <div class="ipsSpoiler_contents ipsClearfix">
-            <div class="spoilerGalleryGrid">
-                
-            <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/hl2_helicopter__custom_boss__36841_0.jpg?1796014068"
-               data-gm-gallery="gm-gallery-36841"
-               data-gm-index="0"
-               data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36841"
-               target="_blank"
-               rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/hl2_helicopter__custom_boss__36841_0.jpg?1796014068" alt="GameMaps media 1" loading="lazy">
-            </a>
-            
-            </div>
-        </div>
-    </div>
-
-    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36841" hidden>
-        <button type="button" class="gmLightboxBtn gmLightboxClose" aria-label="Close">&times;</button>
-        <button type="button" class="gmLightboxBtn gmLightboxPrev" aria-label="Previous image">&#10094;</button>
-        <img class="gmLightboxImage" src="" alt="">
-        <button type="button" class="gmLightboxBtn gmLightboxNext" aria-label="Next image">&#10095;</button>
-        <div class="gmLightboxCounter">1 / 1</div>
-    </div>
-
-    
-    <script>
-    (function () {
-        if (window.__gmGalleryInitialized) {
-            return;
-        }
-        window.__gmGalleryInitialized = true;
-
-        function getOpenModal() {
-            return document.querySelector('.gmLightbox.is-open');
-        }
-
-        function getGalleryLinks(group) {
-            var allLinks = Array.prototype.slice.call(document.querySelectorAll('a[data-gm-gallery]'));
-            return allLinks.filter(function (link) {
-                return link.getAttribute('data-gm-gallery') === group;
-            });
-        }
-
-        function closeModal(modal) {
-            if (!modal) {
-                return;
-            }
-            modal.classList.remove('is-open');
-            modal.setAttribute('hidden', 'hidden');
-            var image = modal.querySelector('.gmLightboxImage');
-            if (image) {
-                image.removeAttribute('src');
-            }
-            document.documentElement.classList.remove('gmLightboxOpen');
-        }
-
-        function renderModal(modal) {
-            var links = modal.__gmLinks || [];
-            if (!links.length) {
-                return;
-            }
-
-            var index = modal.__gmIndex || 0;
-            if (index < 0) {
-                index = links.length - 1;
-            }
-            if (index >= links.length) {
-                index = 0;
-            }
-
-            modal.__gmIndex = index;
-            var activeLink = links[index];
-            var image = modal.querySelector('.gmLightboxImage');
-            var thumb = activeLink.querySelector('img');
-            var counter = modal.querySelector('.gmLightboxCounter');
-
-            if (image) {
-                image.setAttribute('src', activeLink.getAttribute('href'));
-                image.setAttribute('alt', thumb ? (thumb.getAttribute('alt') || '') : '');
-            }
-
-            if (counter) {
-                counter.textContent = (index + 1) + ' / ' + links.length;
-            }
-        }
-
-        function openModal(modal, links, startIndex) {
-            if (!modal || !links.length) {
-                return;
-            }
-            modal.__gmLinks = links;
-            modal.__gmIndex = startIndex;
-            renderModal(modal);
-            modal.removeAttribute('hidden');
-            modal.classList.add('is-open');
-            document.documentElement.classList.add('gmLightboxOpen');
-        }
-
-        function stepModal(modal, delta) {
-            if (!modal) {
-                return;
-            }
-            modal.__gmIndex = (modal.__gmIndex || 0) + delta;
-            renderModal(modal);
-        }
-
-        document.addEventListener('click', function (event) {
-            var galleryItem = event.target.closest('a[data-gm-gallery]');
-            if (galleryItem) {
-                var group = galleryItem.getAttribute('data-gm-gallery');
-                var modal = document.querySelector('.gmLightbox[data-gm-lightbox="' + group + '"]');
-                var links = getGalleryLinks(group);
-                var startIndex = parseInt(galleryItem.getAttribute('data-gm-index') || '0', 10);
-                if (modal && links.length) {
-                    event.preventDefault();
-                    openModal(modal, links, startIndex);
-                }
-                return;
-            }
-
-            var closeButton = event.target.closest('.gmLightboxClose');
-            if (closeButton) {
-                closeModal(closeButton.closest('.gmLightbox'));
-                return;
-            }
-
-            var prevButton = event.target.closest('.gmLightboxPrev');
-            if (prevButton) {
-                stepModal(prevButton.closest('.gmLightbox'), -1);
-                return;
-            }
-
-            var nextButton = event.target.closest('.gmLightboxNext');
-            if (nextButton) {
-                stepModal(nextButton.closest('.gmLightbox'), 1);
-                return;
-            }
-
-            var openModalElement = event.target.classList.contains('gmLightbox') ? event.target : null;
-            if (openModalElement) {
-                closeModal(openModalElement);
-            }
-        });
-
-        document.addEventListener('keydown', function (event) {
-            var modal = getOpenModal();
-            if (!modal) {
-                return;
-            }
-
-            if (event.key === 'Escape') {
-                closeModal(modal);
-            } else if (event.key === 'ArrowLeft') {
-                stepModal(modal, -1);
-            } else if (event.key === 'ArrowRight') {
-                stepModal(modal, 1);
-            }
-        });
-    })();
-    </script>
-    
-    
-    <div class="gm-description-text">░░░░░░░░░░░░░░░░░░░░░░░░░░░░▄▄▄░░░░░░░░░
-░░░░░░░░░░░░░░▄▄▄▄▄▄▄▄░░░░░░█████▄░░░░░░
-░░░░░░░░░▄▄█████████████▀░░▄░░▀████▄░░░░
-░░░░░░▄▄███▀▀░░▄▄▄▄▄▄░░▀░░████▄░▀████░░░
-░░░░▄███▀░▄▄██████▀▀███░░▄█▀▀░▀▀▄░▀███▄░
-░░░▄██▀░▄███▀▀▀███▄▄██░░▄██░░░░░█▄░▀███░
-░░███░▄██████████████▀░░███▄░░░▄██▄░████
-░███░▄████░█████░▀██▀░░█████████▀▀▀░░░░░
-▄██░░██████▀▀███████░░▀▀▀▀▀░░░░░░░░░░░░░
-███░██████░░░░█████░░░░░░░░░▄▄▄▄░░██░░░░
-██░░██████▄░░▄█████▄▄▄█████▀▀███░░██░░░░
-███░███▄░▀█████▀▀███████████████░░██░░░░
-███░▀██████▀████▄▄█████▄▄███▀███░▄██░░░░
-░██▄░██████▄▄██████▀▀▀█████▄▄██░░██▀░░░░
-░▀██▄░▀█▀▀████████░░░░░███████░░██▀░░░░░
-░░▀██▄░▀███████████▄░▄▄█████▀░▄██▀░░░░░░
-░░░░▀██▄░░▀███▄▄▄████████▀▀░▄███▀░░░░░░░
-░░░░░░▀███▄░░▀▀▀▀▀▀▀▀▀▀░░▄▄███▀░░░░░░░░░
-░░░░░░░░▀▀████▄▄▄▄▄▄▄▄█████▀░░░░░░░░░░░░
-░░░░░░░░░░░░░▀▀▀▀▀▀▀▀▀▀░░░░░░░░░░░░░░░░░
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-░░░░░░░█████████████████████████░░░░░░░░
-░░░░░░░█────█───█────█────█────█░░░░░░░░
-░░░░░░░█─██─██─████──███──█─██─█░░░░░░░░
-░░░░░░░█────██─███──███──██────█░░░░░░░░
-░░░░░░░█─█████─██──███──███─██─█░░░░░░░░
-░░░░░░░█─████───█────█────█─██─█░░░░░░░░
-░░░░░░░█████████████████████████░░░░░░░░
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-🄷🅅🄰🄽🄶 🄰🄻🅂🄾 🄲🄾🄽🅃🅁🄸🄱🅄🅃🄴🄳 🅃🄾 🅃🄷🄴 🄲🄾🄳🄴</div>
-    ]]></content:encoded>
-      <pubDate>Mon, 30 Nov 2026 04:51:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>[ 5 Maps ] An Alternative Perspective vA5.1</title>
-      <link>https://www.gamemaps.com/details/34869</link>
-      <guid>https://www.gamemaps.com/details/34869</guid>
-      <description><![CDATA[
-    
-    <style>
-        .gmLightboxOpen {
-            overflow: hidden;
-        }
-
-        .gm-actions {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-            margin: 0 0 12px 0;
-        }
-
-        .gm-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 38px;
-            padding: 8px 14px;
-            border-radius: 8px;
-            text-decoration: none;
-            color: #ffffff;
-            font-weight: 600;
-            font-size: 14px;
-        }
-
-        .gm-btn-article {
-            background: #1d9f61;
-        }
-
-        .gm-btn-steam {
-            background: #1d5fb5;
-        }
-
-        .gm-media-label {
-            margin: 6px 0 8px 0;
-            font-size: 14px;
-            font-weight: 600;
-            letter-spacing: .2px;
-        }
-
-        .cleanSpoilerGallery {
-            margin: 14px 0;
-            border-radius: 10px;
-            overflow: hidden;
-        }
-
-        .cleanSpoilerGallery .ipsSpoiler_header {
-            padding: 11px 14px;
-            background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
-            border: 1px solid rgba(255,255,255,.08);
-            border-bottom: 0;
-            border-radius: 10px 10px 0 0;
-        }
-
-        .cleanSpoilerGallery .ipsSpoiler_header span {
-            font-size: 13px;
-            font-weight: 600;
-            letter-spacing: .2px;
-            color: #e8e8e8;
-        }
-
-        .cleanSpoilerGallery .ipsSpoiler_contents {
-            padding: 12px;
-            background: rgba(255,255,255,.035);
-            border: 1px solid rgba(255,255,255,.08);
-            border-radius: 0 0 10px 10px;
-        }
-
-        .cleanSpoilerGallery .spoilerGalleryGrid {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            align-items: flex-start;
-        }
-
-        .cleanSpoilerGallery .spoilerGalleryItem {
-            display: inline-block;
-            overflow: hidden;
-            border-radius: 8px;
-            background: #111;
-            border: 1px solid rgba(255,255,255,.07);
-            width: 188px;
-            text-decoration: none;
-        }
-
-        .cleanSpoilerGallery .spoilerGalleryItem img {
-            width: 100%;
-            height: 112px;
-            object-fit: cover;
-            display: block;
-            border-radius: 8px;
-            transition: transform .25s ease, filter .25s ease;
-        }
-
-        .cleanSpoilerGallery .spoilerGalleryItem:hover img {
-            transform: scale(1.025);
-            filter: brightness(1.06);
-        }
-
-        .gm-description-text {
-            white-space: pre-wrap;
-            line-height: 1.6;
-            font-size: 15px;
-        }
-
-        .gm-description-text a {
-            color: #1d5fb5;
-            text-decoration: underline;
-        }
-
-        .gm-description-text a.gm-inline-steam {
-            display: inline-block;
-            margin-top: 6px;
-            padding: 3px 8px;
-            border-radius: 6px;
-            border: 1px solid #1d5fb5;
-            text-decoration: none;
-        }
-
-        .gmLightbox {
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, .86);
-            display: none;
-            align-items: center;
-            justify-content: center;
-            z-index: 2147483640;
-            padding: 20px;
-        }
-
-        .gmLightbox.is-open {
-            display: flex;
-        }
-
-        .gmLightboxImage {
-            max-width: min(92vw, 1500px);
-            max-height: 84vh;
-            border-radius: 8px;
-            object-fit: contain;
-            box-shadow: 0 12px 36px rgba(0, 0, 0, .5);
-        }
-
-        .gmLightboxBtn {
-            position: fixed;
-            border: 0;
-            background: rgba(22, 22, 22, .75);
-            color: #fff;
-            cursor: pointer;
-            border-radius: 8px;
-            font-size: 22px;
-            line-height: 1;
-            padding: 10px 12px;
-        }
-
-        .gmLightboxClose {
-            top: 16px;
-            right: 16px;
-            font-size: 28px;
-            padding: 8px 12px;
-        }
-
-        .gmLightboxPrev {
-            left: 16px;
-            top: 50%;
-            transform: translateY(-50%);
-        }
-
-        .gmLightboxNext {
-            right: 16px;
-            top: 50%;
-            transform: translateY(-50%);
-        }
-
-        .gmLightboxCounter {
-            position: fixed;
-            bottom: 16px;
-            left: 50%;
-            transform: translateX(-50%);
-            color: #fff;
-            background: rgba(18, 18, 18, .72);
-            border-radius: 999px;
-            padding: 6px 12px;
-            font-size: 12px;
-        }
-
-        @media (max-width: 640px) {
-            .cleanSpoilerGallery .spoilerGalleryItem {
-                width: calc(50% - 5px);
-            }
-
-            .cleanSpoilerGallery .spoilerGalleryItem img {
-                height: 105px;
-            }
-
-            .gm-btn {
-                width: 100%;
-            }
-
-            .gmLightboxPrev,
-            .gmLightboxNext {
-                font-size: 18px;
-                padding: 8px 10px;
-            }
-        }
-
-        @media (max-width: 420px) {
-            .cleanSpoilerGallery .spoilerGalleryItem {
-                width: 100%;
-            }
-
-            .cleanSpoilerGallery .spoilerGalleryItem img {
-                height: 150px;
-            }
-        }
-    </style>
-    
-    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/34869" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
-    
-    <div class="gm-media-label">Media</div>
-    <div class="ipsSpoiler cleanSpoilerGallery" data-ipsspoiler>
-        <div class="ipsSpoiler_header">
-            <span>Media gallery</span>
-        </div>
-        <div class="ipsSpoiler_contents ipsClearfix">
-            <div class="spoilerGalleryGrid">
-                
-            <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_9.jpg?1763868933"
-               data-gm-gallery="gm-gallery-34869"
-               data-gm-index="0"
-               data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
-               target="_blank"
-               rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_9.jpg?1763868933" alt="GameMaps media 1" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_0.jpg?1796253087" alt="GameMaps media 1" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_0.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_1.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="1"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_0.jpg?1763868743" alt="GameMaps media 2" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_1.jpg?1796253087" alt="GameMaps media 2" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_1.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_2.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="2"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_1.jpg?1763868743" alt="GameMaps media 3" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_2.jpg?1796253087" alt="GameMaps media 3" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_2.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_3.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="3"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_2.jpg?1763868743" alt="GameMaps media 4" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_3.jpg?1796253087" alt="GameMaps media 4" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_3.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_4.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="4"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_3.jpg?1763868743" alt="GameMaps media 5" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_4.jpg?1796253087" alt="GameMaps media 5" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_4.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_5.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="5"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_4.jpg?1763868743" alt="GameMaps media 6" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_5.jpg?1796253087" alt="GameMaps media 6" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_5.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_6.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="6"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_5.jpg?1763868743" alt="GameMaps media 7" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_6.jpg?1796253087" alt="GameMaps media 7" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_6.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_7.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="7"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_6.jpg?1763868743" alt="GameMaps media 8" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_7.jpg?1796253087" alt="GameMaps media 8" loading="lazy">
             </a>
             
             </div>
         </div>
     </div>
 
-    <div class="gmLightbox" data-gm-lightbox="gm-gallery-34869" hidden>
+    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36857" hidden>
         <button type="button" class="gmLightboxBtn gmLightboxClose" aria-label="Close">&times;</button>
         <button type="button" class="gmLightboxBtn gmLightboxPrev" aria-label="Previous image">&#10094;</button>
         <img class="gmLightboxImage" src="" alt="">
@@ -1322,19 +476,20 @@
     </script>
     
     
-    <div class="gm-description-text">Sometime to solve an issue you need to look at it in a new perspective... unless the issue is the new perspective...
+    <div class="gm-description-text">bo2 hamr ak47 (AKM)
 
----
+Call of Duty: Black Ops II (2012) HAMR [FN SCAR-H STD - 7.62x51mm NATO] light machine gun skin.
+Left 4 Dead 2 AK47/AKM replacement skin.
 
-This was originally made as a collab with another friend, two maps, two weeks, no communication with one agreed upon theme... but because I grew attached to this idea, I decided to run with it and see where I can take this bizarre concept~
+scripts More
 
-This is very early in development, if you find bugs or have feedback, there is a discussion board on this mod or make your own... I ask and encourage all feedback~
+add hud icon
+Rate of fire - 625-RPM
+75 bullets
+Add sound
 
-I am trying to do something truly unique with the campaign, something you have never seen in other campaigns, so this kind of gameplay is uncharted in this game. If you really do hate it, believe it or not I do want to know, because &quot;Standing Gauntlet&quot; are a new type of event in this game in particular, and I do want to keep tweaking the numbers or bring down necessary sledge hammers till this is fun for majority of players~
-
-I came out of retirement to make one more campaign... I want this to be the culmination of my time in this game and in the mapping scene for l4d2...
-This game has been an obsession of my since L4D1. I have seen the and lived through the golden age, seeing new incredbile campaigns posted on L4D2maps. I have seen when campaigns were teased, the work in progress flow and the rather common death of maps shared to quickly: Last Bastion, From Palms to Bombs, Life&#x27;s a Beach. I was there to see the steady decline of campaigns, and the surgence from different cultures: like when &quot;somefun&quot; &quot;greybox&quot; and the first &quot;hehe4&quot; campaign came out.
-And even own campaigns and failures. I have 7 maps publicly available on the workshop. If you count Gamemaps, that is now 8, if you count mediafire links from 3rd party websites of review blogs, that is now 9, if you can somehow get dead links to work again on old forums, that is now 12... If you count the campaigns that were worked on enough to have a name a tag line? 29 maps. I love doing this, I love making maps. I love doing this</div>
+skin - ThunderKiss65 [Black Ops 2 FNH HAMR[SCAR] v2]
+Port and Compile - l4dkk</div>
     ]]></description>
       <content:encoded><![CDATA[
     
@@ -1554,7 +709,7 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
         }
     </style>
     
-    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/34869" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
+    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36857" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
     
     <div class="gm-media-label">Media</div>
     <div class="ipsSpoiler cleanSpoilerGallery" data-ipsspoiler>
@@ -1565,98 +720,98 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
             <div class="spoilerGalleryGrid">
                 
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_9.jpg?1763868933"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_0.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="0"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_9.jpg?1763868933" alt="GameMaps media 1" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_0.jpg?1796253087" alt="GameMaps media 1" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_0.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_1.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="1"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_0.jpg?1763868743" alt="GameMaps media 2" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_1.jpg?1796253087" alt="GameMaps media 2" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_1.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_2.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="2"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_1.jpg?1763868743" alt="GameMaps media 3" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_2.jpg?1796253087" alt="GameMaps media 3" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_2.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_3.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="3"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_2.jpg?1763868743" alt="GameMaps media 4" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_3.jpg?1796253087" alt="GameMaps media 4" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_3.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_4.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="4"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_3.jpg?1763868743" alt="GameMaps media 5" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_4.jpg?1796253087" alt="GameMaps media 5" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_4.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_5.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="5"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_4.jpg?1763868743" alt="GameMaps media 6" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_5.jpg?1796253087" alt="GameMaps media 6" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_5.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_6.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="6"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_5.jpg?1763868743" alt="GameMaps media 7" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_6.jpg?1796253087" alt="GameMaps media 7" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_6.jpg?1763868743"
-               data-gm-gallery="gm-gallery-34869"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_7.jpg?1796253087"
+               data-gm-gallery="gm-gallery-36857"
                data-gm-index="7"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-34869"
+               data-ipslightbox-group="gm-gallery-36857"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/an_alternative_perspective_va3_1_34869_6.jpg?1763868743" alt="GameMaps media 8" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/bo2_hamr_ak47__akm__36857_7.jpg?1796253087" alt="GameMaps media 8" loading="lazy">
             </a>
             
             </div>
         </div>
     </div>
 
-    <div class="gmLightbox" data-gm-lightbox="gm-gallery-34869" hidden>
+    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36857" hidden>
         <button type="button" class="gmLightboxBtn gmLightboxClose" aria-label="Close">&times;</button>
         <button type="button" class="gmLightboxBtn gmLightboxPrev" aria-label="Previous image">&#10094;</button>
         <img class="gmLightboxImage" src="" alt="">
@@ -1802,26 +957,27 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
     </script>
     
     
-    <div class="gm-description-text">Sometime to solve an issue you need to look at it in a new perspective... unless the issue is the new perspective...
+    <div class="gm-description-text">bo2 hamr ak47 (AKM)
 
----
+Call of Duty: Black Ops II (2012) HAMR [FN SCAR-H STD - 7.62x51mm NATO] light machine gun skin.
+Left 4 Dead 2 AK47/AKM replacement skin.
 
-This was originally made as a collab with another friend, two maps, two weeks, no communication with one agreed upon theme... but because I grew attached to this idea, I decided to run with it and see where I can take this bizarre concept~
+scripts More
 
-This is very early in development, if you find bugs or have feedback, there is a discussion board on this mod or make your own... I ask and encourage all feedback~
+add hud icon
+Rate of fire - 625-RPM
+75 bullets
+Add sound
 
-I am trying to do something truly unique with the campaign, something you have never seen in other campaigns, so this kind of gameplay is uncharted in this game. If you really do hate it, believe it or not I do want to know, because &quot;Standing Gauntlet&quot; are a new type of event in this game in particular, and I do want to keep tweaking the numbers or bring down necessary sledge hammers till this is fun for majority of players~
-
-I came out of retirement to make one more campaign... I want this to be the culmination of my time in this game and in the mapping scene for l4d2...
-This game has been an obsession of my since L4D1. I have seen the and lived through the golden age, seeing new incredbile campaigns posted on L4D2maps. I have seen when campaigns were teased, the work in progress flow and the rather common death of maps shared to quickly: Last Bastion, From Palms to Bombs, Life&#x27;s a Beach. I was there to see the steady decline of campaigns, and the surgence from different cultures: like when &quot;somefun&quot; &quot;greybox&quot; and the first &quot;hehe4&quot; campaign came out.
-And even own campaigns and failures. I have 7 maps publicly available on the workshop. If you count Gamemaps, that is now 8, if you count mediafire links from 3rd party websites of review blogs, that is now 9, if you can somehow get dead links to work again on old forums, that is now 12... If you count the campaigns that were worked on enough to have a name a tag line? 29 maps. I love doing this, I love making maps. I love doing this</div>
+skin - ThunderKiss65 [Black Ops 2 FNH HAMR[SCAR] v2]
+Port and Compile - l4dkk</div>
     ]]></content:encoded>
-      <pubDate>Sun, 29 Nov 2026 22:57:48 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 23:23:41 +0000</pubDate>
     </item>
     <item>
-      <title>[ Map ] PlayVan</title>
-      <link>https://www.gamemaps.com/details/36840</link>
-      <guid>https://www.gamemaps.com/details/36840</guid>
+      <title>[ Mod ] Only Zenless Zone Zero Orphie (request)</title>
+      <link>https://www.gamemaps.com/details/36856</link>
+      <guid>https://www.gamemaps.com/details/36856</guid>
       <description><![CDATA[
     
     <style>
@@ -2040,7 +1196,7 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
         }
     </style>
     
-    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36840" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
+    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36856" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
     
     <div class="gm-media-label">Media</div>
     <div class="ipsSpoiler cleanSpoilerGallery" data-ipsspoiler>
@@ -2051,59 +1207,103 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
             <div class="spoilerGalleryGrid">
                 
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_0.jpg?1795991059"
-               data-gm-gallery="gm-gallery-36840"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_0.jpg?1796251439"
+               data-gm-gallery="gm-gallery-36856"
                data-gm-index="0"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36840"
+               data-ipslightbox-group="gm-gallery-36856"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_0.jpg?1795991059" alt="GameMaps media 1" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_0.jpg?1796251439" alt="GameMaps media 1" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_1.jpg?1795991059"
-               data-gm-gallery="gm-gallery-36840"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_1.jpg?1796251439"
+               data-gm-gallery="gm-gallery-36856"
                data-gm-index="1"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36840"
+               data-ipslightbox-group="gm-gallery-36856"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_1.jpg?1795991059" alt="GameMaps media 2" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_1.jpg?1796251439" alt="GameMaps media 2" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_2.jpg?1795991060"
-               data-gm-gallery="gm-gallery-36840"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_2.jpg?1796251439"
+               data-gm-gallery="gm-gallery-36856"
                data-gm-index="2"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36840"
+               data-ipslightbox-group="gm-gallery-36856"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_2.jpg?1795991060" alt="GameMaps media 3" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_2.jpg?1796251439" alt="GameMaps media 3" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_3.jpg?1795991060"
-               data-gm-gallery="gm-gallery-36840"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_3.jpg?1796251439"
+               data-gm-gallery="gm-gallery-36856"
                data-gm-index="3"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36840"
+               data-ipslightbox-group="gm-gallery-36856"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_3.jpg?1795991060" alt="GameMaps media 4" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_3.jpg?1796251439" alt="GameMaps media 4" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_4.jpg?1796251439"
+               data-gm-gallery="gm-gallery-36856"
+               data-gm-index="4"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36856"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_4.jpg?1796251439" alt="GameMaps media 5" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_5.jpg?1796251440"
+               data-gm-gallery="gm-gallery-36856"
+               data-gm-index="5"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36856"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_5.jpg?1796251440" alt="GameMaps media 6" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_6.jpg?1796251440"
+               data-gm-gallery="gm-gallery-36856"
+               data-gm-index="6"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36856"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_6.jpg?1796251440" alt="GameMaps media 7" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_7.jpg?1796251440"
+               data-gm-gallery="gm-gallery-36856"
+               data-gm-index="7"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36856"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_7.jpg?1796251440" alt="GameMaps media 8" loading="lazy">
             </a>
             
             </div>
         </div>
     </div>
 
-    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36840" hidden>
+    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36856" hidden>
         <button type="button" class="gmLightboxBtn gmLightboxClose" aria-label="Close">&times;</button>
         <button type="button" class="gmLightboxBtn gmLightboxPrev" aria-label="Previous image">&#10094;</button>
         <img class="gmLightboxImage" src="" alt="">
         <button type="button" class="gmLightboxBtn gmLightboxNext" aria-label="Next image">&#10095;</button>
-        <div class="gmLightboxCounter">1 / 4</div>
+        <div class="gmLightboxCounter">1 / 8</div>
     </div>
 
     
@@ -2244,7 +1444,29 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
     </script>
     
     
-    <div class="gm-description-text">‎￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶￶</div>
+    <div class="gm-description-text">Only Zenless Zone Zero Orphie (request)
+
+Zenless Zone Zero (2024) Orphie Survivor Skin.
+Replaces all survivors L4D1(bill,francis,louis,zoey),L4D2 (nick,coach,ellis,rochelle) Skin.
+
+Credits:
+
+skin - GabryTheSniper [Zenless Zone Zero - Orphie - Rochelle]
+skin edit - l4dkk
+
+9.vpk files are included in the compressed file.
+
+Zenless Zone Zero Orphie Bill.vpk (bill skin)
+Zenless Zone Zero Orphie francis.vpk (francis skin)
+Zenless Zone Zero Orphie Louis.vpk (Louis skin)
+Zenless Zone Zero Orphie Zoey.vpk (zoey skin)
+Zenless Zone Zero Orphie coach.vpk (coach skin)
+Zenless Zone Zero Orphie Ellis.vpk (Ellis skin)
+Zenless Zone Zero Orphie nick.vpk (nick skin)
+Zenless Zone Zero Orphie Rochelle.vpk (Rochelle skin)
+Only Zenless Zone Zero Orphie.vpk (all survivors)
+
+This skin works best on local servers and in single player (character animations will not work in multiplayer)</div>
     ]]></description>
       <content:encoded><![CDATA[
     
@@ -2464,7 +1686,7 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
         }
     </style>
     
-    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36840" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
+    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36856" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
     
     <div class="gm-media-label">Media</div>
     <div class="ipsSpoiler cleanSpoilerGallery" data-ipsspoiler>
@@ -2475,59 +1697,103 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
             <div class="spoilerGalleryGrid">
                 
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_0.jpg?1795991059"
-               data-gm-gallery="gm-gallery-36840"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_0.jpg?1796251439"
+               data-gm-gallery="gm-gallery-36856"
                data-gm-index="0"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36840"
+               data-ipslightbox-group="gm-gallery-36856"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_0.jpg?1795991059" alt="GameMaps media 1" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_0.jpg?1796251439" alt="GameMaps media 1" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_1.jpg?1795991059"
-               data-gm-gallery="gm-gallery-36840"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_1.jpg?1796251439"
+               data-gm-gallery="gm-gallery-36856"
                data-gm-index="1"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36840"
+               data-ipslightbox-group="gm-gallery-36856"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_1.jpg?1795991059" alt="GameMaps media 2" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_1.jpg?1796251439" alt="GameMaps media 2" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_2.jpg?1795991060"
-               data-gm-gallery="gm-gallery-36840"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_2.jpg?1796251439"
+               data-gm-gallery="gm-gallery-36856"
                data-gm-index="2"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36840"
+               data-ipslightbox-group="gm-gallery-36856"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_2.jpg?1795991060" alt="GameMaps media 3" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_2.jpg?1796251439" alt="GameMaps media 3" loading="lazy">
             </a>
             
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_3.jpg?1795991060"
-               data-gm-gallery="gm-gallery-36840"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_3.jpg?1796251439"
+               data-gm-gallery="gm-gallery-36856"
                data-gm-index="3"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36840"
+               data-ipslightbox-group="gm-gallery-36856"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/playvan_36840_3.jpg?1795991060" alt="GameMaps media 4" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_3.jpg?1796251439" alt="GameMaps media 4" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_4.jpg?1796251439"
+               data-gm-gallery="gm-gallery-36856"
+               data-gm-index="4"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36856"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_4.jpg?1796251439" alt="GameMaps media 5" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_5.jpg?1796251440"
+               data-gm-gallery="gm-gallery-36856"
+               data-gm-index="5"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36856"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_5.jpg?1796251440" alt="GameMaps media 6" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_6.jpg?1796251440"
+               data-gm-gallery="gm-gallery-36856"
+               data-gm-index="6"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36856"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_6.jpg?1796251440" alt="GameMaps media 7" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_7.jpg?1796251440"
+               data-gm-gallery="gm-gallery-36856"
+               data-gm-index="7"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36856"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_zenless_zone_zero_orphie__request__36856_7.jpg?1796251440" alt="GameMaps media 8" loading="lazy">
             </a>
             
             </div>
         </div>
     </div>
 
-    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36840" hidden>
+    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36856" hidden>
         <button type="button" class="gmLightboxBtn gmLightboxClose" aria-label="Close">&times;</button>
         <button type="button" class="gmLightboxBtn gmLightboxPrev" aria-label="Previous image">&#10094;</button>
         <img class="gmLightboxImage" src="" alt="">
         <button type="button" class="gmLightboxBtn gmLightboxNext" aria-label="Next image">&#10095;</button>
-        <div class="gmLightboxCounter">1 / 4</div>
+        <div class="gmLightboxCounter">1 / 8</div>
     </div>
 
     
@@ -2668,14 +1934,36 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
     </script>
     
     
-    <div class="gm-description-text">‎￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶ ￶￶</div>
+    <div class="gm-description-text">Only Zenless Zone Zero Orphie (request)
+
+Zenless Zone Zero (2024) Orphie Survivor Skin.
+Replaces all survivors L4D1(bill,francis,louis,zoey),L4D2 (nick,coach,ellis,rochelle) Skin.
+
+Credits:
+
+skin - GabryTheSniper [Zenless Zone Zero - Orphie - Rochelle]
+skin edit - l4dkk
+
+9.vpk files are included in the compressed file.
+
+Zenless Zone Zero Orphie Bill.vpk (bill skin)
+Zenless Zone Zero Orphie francis.vpk (francis skin)
+Zenless Zone Zero Orphie Louis.vpk (Louis skin)
+Zenless Zone Zero Orphie Zoey.vpk (zoey skin)
+Zenless Zone Zero Orphie coach.vpk (coach skin)
+Zenless Zone Zero Orphie Ellis.vpk (Ellis skin)
+Zenless Zone Zero Orphie nick.vpk (nick skin)
+Zenless Zone Zero Orphie Rochelle.vpk (Rochelle skin)
+Only Zenless Zone Zero Orphie.vpk (all survivors)
+
+This skin works best on local servers and in single player (character animations will not work in multiplayer)</div>
     ]]></content:encoded>
-      <pubDate>Sun, 29 Nov 2026 22:25:58 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 22:49:26 +0000</pubDate>
     </item>
     <item>
-      <title>[ Mod ] M60 with 450 RPM, 63 DMG, and 250 Rounds</title>
-      <link>https://www.gamemaps.com/details/36838</link>
-      <guid>https://www.gamemaps.com/details/36838</guid>
+      <title>[ Mod ] Only ASHLEY GRAHAM RE4R v5 (request)</title>
+      <link>https://www.gamemaps.com/details/36855</link>
+      <guid>https://www.gamemaps.com/details/36855</guid>
       <description><![CDATA[
     
     <style>
@@ -2894,7 +2182,7 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
         }
     </style>
     
-    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36838" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
+    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36855" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
     
     <div class="gm-media-label">Media</div>
     <div class="ipsSpoiler cleanSpoilerGallery" data-ipsspoiler>
@@ -2905,26 +2193,103 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
             <div class="spoilerGalleryGrid">
                 
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/m60_with_450_rpm__63_dmg__and_250_rounds_36838_0.jpg?1795947733"
-               data-gm-gallery="gm-gallery-36838"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_0.jpg?1796250297"
+               data-gm-gallery="gm-gallery-36855"
                data-gm-index="0"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36838"
+               data-ipslightbox-group="gm-gallery-36855"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/m60_with_450_rpm__63_dmg__and_250_rounds_36838_0.jpg?1795947733" alt="GameMaps media 1" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_0.jpg?1796250297" alt="GameMaps media 1" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_1.jpg?1796250297"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="1"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_1.jpg?1796250297" alt="GameMaps media 2" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_2.jpg?1796250297"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="2"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_2.jpg?1796250297" alt="GameMaps media 3" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_3.jpg?1796250298"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="3"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_3.jpg?1796250298" alt="GameMaps media 4" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_4.jpg?1796250298"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="4"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_4.jpg?1796250298" alt="GameMaps media 5" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_5.jpg?1796250298"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="5"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_5.jpg?1796250298" alt="GameMaps media 6" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_6.jpg?1796250298"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="6"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_6.jpg?1796250298" alt="GameMaps media 7" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_7.jpg?1796250298"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="7"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_7.jpg?1796250298" alt="GameMaps media 8" loading="lazy">
             </a>
             
             </div>
         </div>
     </div>
 
-    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36838" hidden>
+    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36855" hidden>
         <button type="button" class="gmLightboxBtn gmLightboxClose" aria-label="Close">&times;</button>
         <button type="button" class="gmLightboxBtn gmLightboxPrev" aria-label="Previous image">&#10094;</button>
         <img class="gmLightboxImage" src="" alt="">
         <button type="button" class="gmLightboxBtn gmLightboxNext" aria-label="Next image">&#10095;</button>
-        <div class="gmLightboxCounter">1 / 1</div>
+        <div class="gmLightboxCounter">1 / 8</div>
     </div>
 
     
@@ -3065,7 +2430,29 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
     </script>
     
     
-    <div class="gm-description-text">M60 with 450 RPM instead of the default 545, 63 DMG instead of 50, and 250 Rounds instead of 150. There&#x27;s this addon that replaces the m60 with the m2 browning machine gun from fallout I think, so I made this to use with that.</div>
+    <div class="gm-description-text">Only ASHLEY GRAHAM RE4R v5 (request)
+
+RESIDENT EVIL 4 (2023) Ashley Graham Survivor Skin.
+Replaces all survivors L4D1(bill,francis,louis,zoey),L4D2 (nick,coach,ellis,rochelle) Skin.
+
+Credits:
+
+skin - Diego.Val [ASHLEY GRAHAM - RE4R v5 Zoey]
+skin edit - l4dkk
+
+9.vpk files are included in the compressed file.
+
+ASHLEY GRAHAM RE4R v5 Bill.vpk (bill skin)
+ASHLEY GRAHAM RE4R v5 francis.vpk (francis skin)
+ASHLEY GRAHAM RE4R v5 Louis.vpk (Louis skin)
+ASHLEY GRAHAM RE4R v5 Zoey.vpk (zoey skin)
+ASHLEY GRAHAM RE4R v5 coach.vpk (coach skin)
+ASHLEY GRAHAM RE4R v5 Ellis.vpk (Ellis skin)
+ASHLEY GRAHAM RE4R v5 nick.vpk (nick skin)
+ASHLEY GRAHAM RE4R v5 Rochelle.vpk (Rochelle skin)
+Only ASHLEY GRAHAM RE4R v5.vpk (all survivors)
+
+This skin works best on local servers and in single player (character animations will not work in multiplayer)</div>
     ]]></description>
       <content:encoded><![CDATA[
     
@@ -3285,7 +2672,7 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
         }
     </style>
     
-    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36838" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
+    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36855" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
     
     <div class="gm-media-label">Media</div>
     <div class="ipsSpoiler cleanSpoilerGallery" data-ipsspoiler>
@@ -3296,26 +2683,103 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
             <div class="spoilerGalleryGrid">
                 
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/m60_with_450_rpm__63_dmg__and_250_rounds_36838_0.jpg?1795947733"
-               data-gm-gallery="gm-gallery-36838"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_0.jpg?1796250297"
+               data-gm-gallery="gm-gallery-36855"
                data-gm-index="0"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36838"
+               data-ipslightbox-group="gm-gallery-36855"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/m60_with_450_rpm__63_dmg__and_250_rounds_36838_0.jpg?1795947733" alt="GameMaps media 1" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_0.jpg?1796250297" alt="GameMaps media 1" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_1.jpg?1796250297"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="1"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_1.jpg?1796250297" alt="GameMaps media 2" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_2.jpg?1796250297"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="2"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_2.jpg?1796250297" alt="GameMaps media 3" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_3.jpg?1796250298"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="3"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_3.jpg?1796250298" alt="GameMaps media 4" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_4.jpg?1796250298"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="4"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_4.jpg?1796250298" alt="GameMaps media 5" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_5.jpg?1796250298"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="5"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_5.jpg?1796250298" alt="GameMaps media 6" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_6.jpg?1796250298"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="6"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_6.jpg?1796250298" alt="GameMaps media 7" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_7.jpg?1796250298"
+               data-gm-gallery="gm-gallery-36855"
+               data-gm-index="7"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36855"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r_v5__request__36855_7.jpg?1796250298" alt="GameMaps media 8" loading="lazy">
             </a>
             
             </div>
         </div>
     </div>
 
-    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36838" hidden>
+    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36855" hidden>
         <button type="button" class="gmLightboxBtn gmLightboxClose" aria-label="Close">&times;</button>
         <button type="button" class="gmLightboxBtn gmLightboxPrev" aria-label="Previous image">&#10094;</button>
         <img class="gmLightboxImage" src="" alt="">
         <button type="button" class="gmLightboxBtn gmLightboxNext" aria-label="Next image">&#10095;</button>
-        <div class="gmLightboxCounter">1 / 1</div>
+        <div class="gmLightboxCounter">1 / 8</div>
     </div>
 
     
@@ -3456,14 +2920,36 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
     </script>
     
     
-    <div class="gm-description-text">M60 with 450 RPM instead of the default 545, 63 DMG instead of 50, and 250 Rounds instead of 150. There&#x27;s this addon that replaces the m60 with the m2 browning machine gun from fallout I think, so I made this to use with that.</div>
+    <div class="gm-description-text">Only ASHLEY GRAHAM RE4R v5 (request)
+
+RESIDENT EVIL 4 (2023) Ashley Graham Survivor Skin.
+Replaces all survivors L4D1(bill,francis,louis,zoey),L4D2 (nick,coach,ellis,rochelle) Skin.
+
+Credits:
+
+skin - Diego.Val [ASHLEY GRAHAM - RE4R v5 Zoey]
+skin edit - l4dkk
+
+9.vpk files are included in the compressed file.
+
+ASHLEY GRAHAM RE4R v5 Bill.vpk (bill skin)
+ASHLEY GRAHAM RE4R v5 francis.vpk (francis skin)
+ASHLEY GRAHAM RE4R v5 Louis.vpk (Louis skin)
+ASHLEY GRAHAM RE4R v5 Zoey.vpk (zoey skin)
+ASHLEY GRAHAM RE4R v5 coach.vpk (coach skin)
+ASHLEY GRAHAM RE4R v5 Ellis.vpk (Ellis skin)
+ASHLEY GRAHAM RE4R v5 nick.vpk (nick skin)
+ASHLEY GRAHAM RE4R v5 Rochelle.vpk (Rochelle skin)
+Only ASHLEY GRAHAM RE4R v5.vpk (all survivors)
+
+This skin works best on local servers and in single player (character animations will not work in multiplayer)</div>
     ]]></content:encoded>
-      <pubDate>Sun, 29 Nov 2026 10:24:58 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 22:27:52 +0000</pubDate>
     </item>
     <item>
-      <title>[ Mod ] 2x RPM, 250 Rnd, Decreased Vertical Punch Script (M60)</title>
-      <link>https://www.gamemaps.com/details/36837</link>
-      <guid>https://www.gamemaps.com/details/36837</guid>
+      <title>[ Mod ] Only ASHLEY GRAHAM RE4R (request)</title>
+      <link>https://www.gamemaps.com/details/36854</link>
+      <guid>https://www.gamemaps.com/details/36854</guid>
       <description><![CDATA[
     
     <style>
@@ -3682,7 +3168,7 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
         }
     </style>
     
-    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36837" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
+    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36854" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
     
     <div class="gm-media-label">Media</div>
     <div class="ipsSpoiler cleanSpoilerGallery" data-ipsspoiler>
@@ -3693,26 +3179,103 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
             <div class="spoilerGalleryGrid">
                 
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/2x_rpm__250_rnd__decreased_vertical_punch_script__m60__36837_0.jpg?1795940179"
-               data-gm-gallery="gm-gallery-36837"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_0.jpg?1796249501"
+               data-gm-gallery="gm-gallery-36854"
                data-gm-index="0"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36837"
+               data-ipslightbox-group="gm-gallery-36854"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/2x_rpm__250_rnd__decreased_vertical_punch_script__m60__36837_0.jpg?1795940179" alt="GameMaps media 1" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_0.jpg?1796249501" alt="GameMaps media 1" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_1.jpg?1796249501"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="1"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_1.jpg?1796249501" alt="GameMaps media 2" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_2.jpg?1796249501"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="2"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_2.jpg?1796249501" alt="GameMaps media 3" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_3.jpg?1796249502"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="3"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_3.jpg?1796249502" alt="GameMaps media 4" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_4.jpg?1796249502"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="4"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_4.jpg?1796249502" alt="GameMaps media 5" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_5.jpg?1796249502"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="5"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_5.jpg?1796249502" alt="GameMaps media 6" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_6.jpg?1796249502"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="6"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_6.jpg?1796249502" alt="GameMaps media 7" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_7.jpg?1796249502"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="7"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_7.jpg?1796249502" alt="GameMaps media 8" loading="lazy">
             </a>
             
             </div>
         </div>
     </div>
 
-    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36837" hidden>
+    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36854" hidden>
         <button type="button" class="gmLightboxBtn gmLightboxClose" aria-label="Close">&times;</button>
         <button type="button" class="gmLightboxBtn gmLightboxPrev" aria-label="Previous image">&#10094;</button>
         <img class="gmLightboxImage" src="" alt="">
         <button type="button" class="gmLightboxBtn gmLightboxNext" aria-label="Next image">&#10095;</button>
-        <div class="gmLightboxCounter">1 / 1</div>
+        <div class="gmLightboxCounter">1 / 8</div>
     </div>
 
     
@@ -3853,7 +3416,29 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
     </script>
     
     
-    <div class="gm-description-text">The M60 with 2x RPM and Decreased Vertical Punch Script, and now with 250 rounds.</div>
+    <div class="gm-description-text">Only ASHLEY GRAHAM RE4R (request)
+
+RESIDENT EVIL 4 (2023) Ashley Graham Survivor Skin.
+Replaces all survivors L4D1(bill,francis,louis,zoey),L4D2 (nick,coach,ellis,rochelle) Skin.
+
+Credits:
+
+skin - H.U.N.K [ASHLEY GRAHAM - RE4R - ROCHELLE v2]
+skin edit - l4dkk
+
+9.vpk files are included in the compressed file.
+
+ASHLEY GRAHAM RE4R Bill.vpk (bill skin)
+ASHLEY GRAHAM RE4R francis.vpk (francis skin)
+ASHLEY GRAHAM RE4R Louis.vpk (Louis skin)
+ASHLEY GRAHAM RE4R Zoey.vpk (zoey skin)
+ASHLEY GRAHAM RE4R coach.vpk (coach skin)
+ASHLEY GRAHAM RE4R Ellis.vpk (Ellis skin)
+ASHLEY GRAHAM RE4R nick.vpk (nick skin)
+ASHLEY GRAHAM RE4R Rochelle.vpk (Rochelle skin)
+Only ASHLEY GRAHAM RE4R.vpk (all survivors)
+
+This skin works best on local servers and in single player (character animations will not work in multiplayer)</div>
     ]]></description>
       <content:encoded><![CDATA[
     
@@ -4073,7 +3658,7 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
         }
     </style>
     
-    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36837" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
+    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36854" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
     
     <div class="gm-media-label">Media</div>
     <div class="ipsSpoiler cleanSpoilerGallery" data-ipsspoiler>
@@ -4084,21 +3669,517 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
             <div class="spoilerGalleryGrid">
                 
             <a class="spoilerGalleryItem"
-               href="https://www.gamemaps.com/img/addons/l4d2/ss/2x_rpm__250_rnd__decreased_vertical_punch_script__m60__36837_0.jpg?1795940179"
-               data-gm-gallery="gm-gallery-36837"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_0.jpg?1796249501"
+               data-gm-gallery="gm-gallery-36854"
                data-gm-index="0"
                data-ipslightbox
-               data-ipslightbox-group="gm-gallery-36837"
+               data-ipslightbox-group="gm-gallery-36854"
                target="_blank"
                rel="noopener noreferrer">
-                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/2x_rpm__250_rnd__decreased_vertical_punch_script__m60__36837_0.jpg?1795940179" alt="GameMaps media 1" loading="lazy">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_0.jpg?1796249501" alt="GameMaps media 1" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_1.jpg?1796249501"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="1"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_1.jpg?1796249501" alt="GameMaps media 2" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_2.jpg?1796249501"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="2"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_2.jpg?1796249501" alt="GameMaps media 3" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_3.jpg?1796249502"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="3"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_3.jpg?1796249502" alt="GameMaps media 4" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_4.jpg?1796249502"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="4"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_4.jpg?1796249502" alt="GameMaps media 5" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_5.jpg?1796249502"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="5"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_5.jpg?1796249502" alt="GameMaps media 6" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_6.jpg?1796249502"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="6"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_6.jpg?1796249502" alt="GameMaps media 7" loading="lazy">
+            </a>
+            
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_7.jpg?1796249502"
+               data-gm-gallery="gm-gallery-36854"
+               data-gm-index="7"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36854"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/only_ashley_graham_re4r__request__36854_7.jpg?1796249502" alt="GameMaps media 8" loading="lazy">
             </a>
             
             </div>
         </div>
     </div>
 
-    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36837" hidden>
+    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36854" hidden>
+        <button type="button" class="gmLightboxBtn gmLightboxClose" aria-label="Close">&times;</button>
+        <button type="button" class="gmLightboxBtn gmLightboxPrev" aria-label="Previous image">&#10094;</button>
+        <img class="gmLightboxImage" src="" alt="">
+        <button type="button" class="gmLightboxBtn gmLightboxNext" aria-label="Next image">&#10095;</button>
+        <div class="gmLightboxCounter">1 / 8</div>
+    </div>
+
+    
+    <script>
+    (function () {
+        if (window.__gmGalleryInitialized) {
+            return;
+        }
+        window.__gmGalleryInitialized = true;
+
+        function getOpenModal() {
+            return document.querySelector('.gmLightbox.is-open');
+        }
+
+        function getGalleryLinks(group) {
+            var allLinks = Array.prototype.slice.call(document.querySelectorAll('a[data-gm-gallery]'));
+            return allLinks.filter(function (link) {
+                return link.getAttribute('data-gm-gallery') === group;
+            });
+        }
+
+        function closeModal(modal) {
+            if (!modal) {
+                return;
+            }
+            modal.classList.remove('is-open');
+            modal.setAttribute('hidden', 'hidden');
+            var image = modal.querySelector('.gmLightboxImage');
+            if (image) {
+                image.removeAttribute('src');
+            }
+            document.documentElement.classList.remove('gmLightboxOpen');
+        }
+
+        function renderModal(modal) {
+            var links = modal.__gmLinks || [];
+            if (!links.length) {
+                return;
+            }
+
+            var index = modal.__gmIndex || 0;
+            if (index < 0) {
+                index = links.length - 1;
+            }
+            if (index >= links.length) {
+                index = 0;
+            }
+
+            modal.__gmIndex = index;
+            var activeLink = links[index];
+            var image = modal.querySelector('.gmLightboxImage');
+            var thumb = activeLink.querySelector('img');
+            var counter = modal.querySelector('.gmLightboxCounter');
+
+            if (image) {
+                image.setAttribute('src', activeLink.getAttribute('href'));
+                image.setAttribute('alt', thumb ? (thumb.getAttribute('alt') || '') : '');
+            }
+
+            if (counter) {
+                counter.textContent = (index + 1) + ' / ' + links.length;
+            }
+        }
+
+        function openModal(modal, links, startIndex) {
+            if (!modal || !links.length) {
+                return;
+            }
+            modal.__gmLinks = links;
+            modal.__gmIndex = startIndex;
+            renderModal(modal);
+            modal.removeAttribute('hidden');
+            modal.classList.add('is-open');
+            document.documentElement.classList.add('gmLightboxOpen');
+        }
+
+        function stepModal(modal, delta) {
+            if (!modal) {
+                return;
+            }
+            modal.__gmIndex = (modal.__gmIndex || 0) + delta;
+            renderModal(modal);
+        }
+
+        document.addEventListener('click', function (event) {
+            var galleryItem = event.target.closest('a[data-gm-gallery]');
+            if (galleryItem) {
+                var group = galleryItem.getAttribute('data-gm-gallery');
+                var modal = document.querySelector('.gmLightbox[data-gm-lightbox="' + group + '"]');
+                var links = getGalleryLinks(group);
+                var startIndex = parseInt(galleryItem.getAttribute('data-gm-index') || '0', 10);
+                if (modal && links.length) {
+                    event.preventDefault();
+                    openModal(modal, links, startIndex);
+                }
+                return;
+            }
+
+            var closeButton = event.target.closest('.gmLightboxClose');
+            if (closeButton) {
+                closeModal(closeButton.closest('.gmLightbox'));
+                return;
+            }
+
+            var prevButton = event.target.closest('.gmLightboxPrev');
+            if (prevButton) {
+                stepModal(prevButton.closest('.gmLightbox'), -1);
+                return;
+            }
+
+            var nextButton = event.target.closest('.gmLightboxNext');
+            if (nextButton) {
+                stepModal(nextButton.closest('.gmLightbox'), 1);
+                return;
+            }
+
+            var openModalElement = event.target.classList.contains('gmLightbox') ? event.target : null;
+            if (openModalElement) {
+                closeModal(openModalElement);
+            }
+        });
+
+        document.addEventListener('keydown', function (event) {
+            var modal = getOpenModal();
+            if (!modal) {
+                return;
+            }
+
+            if (event.key === 'Escape') {
+                closeModal(modal);
+            } else if (event.key === 'ArrowLeft') {
+                stepModal(modal, -1);
+            } else if (event.key === 'ArrowRight') {
+                stepModal(modal, 1);
+            }
+        });
+    })();
+    </script>
+    
+    
+    <div class="gm-description-text">Only ASHLEY GRAHAM RE4R (request)
+
+RESIDENT EVIL 4 (2023) Ashley Graham Survivor Skin.
+Replaces all survivors L4D1(bill,francis,louis,zoey),L4D2 (nick,coach,ellis,rochelle) Skin.
+
+Credits:
+
+skin - H.U.N.K [ASHLEY GRAHAM - RE4R - ROCHELLE v2]
+skin edit - l4dkk
+
+9.vpk files are included in the compressed file.
+
+ASHLEY GRAHAM RE4R Bill.vpk (bill skin)
+ASHLEY GRAHAM RE4R francis.vpk (francis skin)
+ASHLEY GRAHAM RE4R Louis.vpk (Louis skin)
+ASHLEY GRAHAM RE4R Zoey.vpk (zoey skin)
+ASHLEY GRAHAM RE4R coach.vpk (coach skin)
+ASHLEY GRAHAM RE4R Ellis.vpk (Ellis skin)
+ASHLEY GRAHAM RE4R nick.vpk (nick skin)
+ASHLEY GRAHAM RE4R Rochelle.vpk (Rochelle skin)
+Only ASHLEY GRAHAM RE4R.vpk (all survivors)
+
+This skin works best on local servers and in single player (character animations will not work in multiplayer)</div>
+    ]]></content:encoded>
+      <pubDate>Wed, 02 Dec 2026 22:19:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[ Mod ] BA EYE OF HORUS M1014 (M1014 NMRIH WSX3 ANIMS)</title>
+      <link>https://www.gamemaps.com/details/36853</link>
+      <guid>https://www.gamemaps.com/details/36853</guid>
+      <description><![CDATA[
+    
+    <style>
+        .gmLightboxOpen {
+            overflow: hidden;
+        }
+
+        .gm-actions {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin: 0 0 12px 0;
+        }
+
+        .gm-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 38px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .gm-btn-article {
+            background: #1d9f61;
+        }
+
+        .gm-btn-steam {
+            background: #1d5fb5;
+        }
+
+        .gm-media-label {
+            margin: 6px 0 8px 0;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: .2px;
+        }
+
+        .cleanSpoilerGallery {
+            margin: 14px 0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .cleanSpoilerGallery .ipsSpoiler_header {
+            padding: 11px 14px;
+            background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+            border: 1px solid rgba(255,255,255,.08);
+            border-bottom: 0;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .cleanSpoilerGallery .ipsSpoiler_header span {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: .2px;
+            color: #e8e8e8;
+        }
+
+        .cleanSpoilerGallery .ipsSpoiler_contents {
+            padding: 12px;
+            background: rgba(255,255,255,.035);
+            border: 1px solid rgba(255,255,255,.08);
+            border-radius: 0 0 10px 10px;
+        }
+
+        .cleanSpoilerGallery .spoilerGalleryGrid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: flex-start;
+        }
+
+        .cleanSpoilerGallery .spoilerGalleryItem {
+            display: inline-block;
+            overflow: hidden;
+            border-radius: 8px;
+            background: #111;
+            border: 1px solid rgba(255,255,255,.07);
+            width: 188px;
+            text-decoration: none;
+        }
+
+        .cleanSpoilerGallery .spoilerGalleryItem img {
+            width: 100%;
+            height: 112px;
+            object-fit: cover;
+            display: block;
+            border-radius: 8px;
+            transition: transform .25s ease, filter .25s ease;
+        }
+
+        .cleanSpoilerGallery .spoilerGalleryItem:hover img {
+            transform: scale(1.025);
+            filter: brightness(1.06);
+        }
+
+        .gm-description-text {
+            white-space: pre-wrap;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        .gm-description-text a {
+            color: #1d5fb5;
+            text-decoration: underline;
+        }
+
+        .gm-description-text a.gm-inline-steam {
+            display: inline-block;
+            margin-top: 6px;
+            padding: 3px 8px;
+            border-radius: 6px;
+            border: 1px solid #1d5fb5;
+            text-decoration: none;
+        }
+
+        .gmLightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, .86);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 2147483640;
+            padding: 20px;
+        }
+
+        .gmLightbox.is-open {
+            display: flex;
+        }
+
+        .gmLightboxImage {
+            max-width: min(92vw, 1500px);
+            max-height: 84vh;
+            border-radius: 8px;
+            object-fit: contain;
+            box-shadow: 0 12px 36px rgba(0, 0, 0, .5);
+        }
+
+        .gmLightboxBtn {
+            position: fixed;
+            border: 0;
+            background: rgba(22, 22, 22, .75);
+            color: #fff;
+            cursor: pointer;
+            border-radius: 8px;
+            font-size: 22px;
+            line-height: 1;
+            padding: 10px 12px;
+        }
+
+        .gmLightboxClose {
+            top: 16px;
+            right: 16px;
+            font-size: 28px;
+            padding: 8px 12px;
+        }
+
+        .gmLightboxPrev {
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .gmLightboxNext {
+            right: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .gmLightboxCounter {
+            position: fixed;
+            bottom: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #fff;
+            background: rgba(18, 18, 18, .72);
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-size: 12px;
+        }
+
+        @media (max-width: 640px) {
+            .cleanSpoilerGallery .spoilerGalleryItem {
+                width: calc(50% - 5px);
+            }
+
+            .cleanSpoilerGallery .spoilerGalleryItem img {
+                height: 105px;
+            }
+
+            .gm-btn {
+                width: 100%;
+            }
+
+            .gmLightboxPrev,
+            .gmLightboxNext {
+                font-size: 18px;
+                padding: 8px 10px;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .cleanSpoilerGallery .spoilerGalleryItem {
+                width: 100%;
+            }
+
+            .cleanSpoilerGallery .spoilerGalleryItem img {
+                height: 150px;
+            }
+        }
+    </style>
+    
+    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36853" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
+    
+    <div class="gm-media-label">Media</div>
+    <div class="ipsSpoiler cleanSpoilerGallery" data-ipsspoiler>
+        <div class="ipsSpoiler_header">
+            <span>Media gallery</span>
+        </div>
+        <div class="ipsSpoiler_contents ipsClearfix">
+            <div class="spoilerGalleryGrid">
+                
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/ba_eye_of_horus_m1014__m1014_nmrih_wsx3_anims__36853_0.jpg?1796188192"
+               data-gm-gallery="gm-gallery-36853"
+               data-gm-index="0"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36853"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/ba_eye_of_horus_m1014__m1014_nmrih_wsx3_anims__36853_0.jpg?1796188192" alt="GameMaps media 1" loading="lazy">
+            </a>
+            
+            </div>
+        </div>
+    </div>
+
+    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36853" hidden>
         <button type="button" class="gmLightboxBtn gmLightboxClose" aria-label="Close">&times;</button>
         <button type="button" class="gmLightboxBtn gmLightboxPrev" aria-label="Previous image">&#10094;</button>
         <img class="gmLightboxImage" src="" alt="">
@@ -4244,9 +4325,406 @@ And even own campaigns and failures. I have 7 maps publicly available on the wor
     </script>
     
     
-    <div class="gm-description-text">The M60 with 2x RPM and Decreased Vertical Punch Script, and now with 250 rounds.</div>
+    <div class="gm-description-text">Replacing Autoshotgun
+
+Replacing Autoshotgun
+Replacing Autoshotgun</div>
+    ]]></description>
+      <content:encoded><![CDATA[
+    
+    <style>
+        .gmLightboxOpen {
+            overflow: hidden;
+        }
+
+        .gm-actions {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin: 0 0 12px 0;
+        }
+
+        .gm-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 38px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .gm-btn-article {
+            background: #1d9f61;
+        }
+
+        .gm-btn-steam {
+            background: #1d5fb5;
+        }
+
+        .gm-media-label {
+            margin: 6px 0 8px 0;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: .2px;
+        }
+
+        .cleanSpoilerGallery {
+            margin: 14px 0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .cleanSpoilerGallery .ipsSpoiler_header {
+            padding: 11px 14px;
+            background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+            border: 1px solid rgba(255,255,255,.08);
+            border-bottom: 0;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .cleanSpoilerGallery .ipsSpoiler_header span {
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: .2px;
+            color: #e8e8e8;
+        }
+
+        .cleanSpoilerGallery .ipsSpoiler_contents {
+            padding: 12px;
+            background: rgba(255,255,255,.035);
+            border: 1px solid rgba(255,255,255,.08);
+            border-radius: 0 0 10px 10px;
+        }
+
+        .cleanSpoilerGallery .spoilerGalleryGrid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: flex-start;
+        }
+
+        .cleanSpoilerGallery .spoilerGalleryItem {
+            display: inline-block;
+            overflow: hidden;
+            border-radius: 8px;
+            background: #111;
+            border: 1px solid rgba(255,255,255,.07);
+            width: 188px;
+            text-decoration: none;
+        }
+
+        .cleanSpoilerGallery .spoilerGalleryItem img {
+            width: 100%;
+            height: 112px;
+            object-fit: cover;
+            display: block;
+            border-radius: 8px;
+            transition: transform .25s ease, filter .25s ease;
+        }
+
+        .cleanSpoilerGallery .spoilerGalleryItem:hover img {
+            transform: scale(1.025);
+            filter: brightness(1.06);
+        }
+
+        .gm-description-text {
+            white-space: pre-wrap;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        .gm-description-text a {
+            color: #1d5fb5;
+            text-decoration: underline;
+        }
+
+        .gm-description-text a.gm-inline-steam {
+            display: inline-block;
+            margin-top: 6px;
+            padding: 3px 8px;
+            border-radius: 6px;
+            border: 1px solid #1d5fb5;
+            text-decoration: none;
+        }
+
+        .gmLightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, .86);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 2147483640;
+            padding: 20px;
+        }
+
+        .gmLightbox.is-open {
+            display: flex;
+        }
+
+        .gmLightboxImage {
+            max-width: min(92vw, 1500px);
+            max-height: 84vh;
+            border-radius: 8px;
+            object-fit: contain;
+            box-shadow: 0 12px 36px rgba(0, 0, 0, .5);
+        }
+
+        .gmLightboxBtn {
+            position: fixed;
+            border: 0;
+            background: rgba(22, 22, 22, .75);
+            color: #fff;
+            cursor: pointer;
+            border-radius: 8px;
+            font-size: 22px;
+            line-height: 1;
+            padding: 10px 12px;
+        }
+
+        .gmLightboxClose {
+            top: 16px;
+            right: 16px;
+            font-size: 28px;
+            padding: 8px 12px;
+        }
+
+        .gmLightboxPrev {
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .gmLightboxNext {
+            right: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .gmLightboxCounter {
+            position: fixed;
+            bottom: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #fff;
+            background: rgba(18, 18, 18, .72);
+            border-radius: 999px;
+            padding: 6px 12px;
+            font-size: 12px;
+        }
+
+        @media (max-width: 640px) {
+            .cleanSpoilerGallery .spoilerGalleryItem {
+                width: calc(50% - 5px);
+            }
+
+            .cleanSpoilerGallery .spoilerGalleryItem img {
+                height: 105px;
+            }
+
+            .gm-btn {
+                width: 100%;
+            }
+
+            .gmLightboxPrev,
+            .gmLightboxNext {
+                font-size: 18px;
+                padding: 8px 10px;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .cleanSpoilerGallery .spoilerGalleryItem {
+                width: 100%;
+            }
+
+            .cleanSpoilerGallery .spoilerGalleryItem img {
+                height: 150px;
+            }
+        }
+    </style>
+    
+    <div class="gm-actions"><a class="gm-btn gm-btn-article" href="https://www.gamemaps.com/details/36853" target="_blank" rel="nofollow noopener noreferrer">View Article</a></div>
+    
+    <div class="gm-media-label">Media</div>
+    <div class="ipsSpoiler cleanSpoilerGallery" data-ipsspoiler>
+        <div class="ipsSpoiler_header">
+            <span>Media gallery</span>
+        </div>
+        <div class="ipsSpoiler_contents ipsClearfix">
+            <div class="spoilerGalleryGrid">
+                
+            <a class="spoilerGalleryItem"
+               href="https://www.gamemaps.com/img/addons/l4d2/ss/ba_eye_of_horus_m1014__m1014_nmrih_wsx3_anims__36853_0.jpg?1796188192"
+               data-gm-gallery="gm-gallery-36853"
+               data-gm-index="0"
+               data-ipslightbox
+               data-ipslightbox-group="gm-gallery-36853"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="https://www.gamemaps.com/img/addons/l4d2/ss/ba_eye_of_horus_m1014__m1014_nmrih_wsx3_anims__36853_0.jpg?1796188192" alt="GameMaps media 1" loading="lazy">
+            </a>
+            
+            </div>
+        </div>
+    </div>
+
+    <div class="gmLightbox" data-gm-lightbox="gm-gallery-36853" hidden>
+        <button type="button" class="gmLightboxBtn gmLightboxClose" aria-label="Close">&times;</button>
+        <button type="button" class="gmLightboxBtn gmLightboxPrev" aria-label="Previous image">&#10094;</button>
+        <img class="gmLightboxImage" src="" alt="">
+        <button type="button" class="gmLightboxBtn gmLightboxNext" aria-label="Next image">&#10095;</button>
+        <div class="gmLightboxCounter">1 / 1</div>
+    </div>
+
+    
+    <script>
+    (function () {
+        if (window.__gmGalleryInitialized) {
+            return;
+        }
+        window.__gmGalleryInitialized = true;
+
+        function getOpenModal() {
+            return document.querySelector('.gmLightbox.is-open');
+        }
+
+        function getGalleryLinks(group) {
+            var allLinks = Array.prototype.slice.call(document.querySelectorAll('a[data-gm-gallery]'));
+            return allLinks.filter(function (link) {
+                return link.getAttribute('data-gm-gallery') === group;
+            });
+        }
+
+        function closeModal(modal) {
+            if (!modal) {
+                return;
+            }
+            modal.classList.remove('is-open');
+            modal.setAttribute('hidden', 'hidden');
+            var image = modal.querySelector('.gmLightboxImage');
+            if (image) {
+                image.removeAttribute('src');
+            }
+            document.documentElement.classList.remove('gmLightboxOpen');
+        }
+
+        function renderModal(modal) {
+            var links = modal.__gmLinks || [];
+            if (!links.length) {
+                return;
+            }
+
+            var index = modal.__gmIndex || 0;
+            if (index < 0) {
+                index = links.length - 1;
+            }
+            if (index >= links.length) {
+                index = 0;
+            }
+
+            modal.__gmIndex = index;
+            var activeLink = links[index];
+            var image = modal.querySelector('.gmLightboxImage');
+            var thumb = activeLink.querySelector('img');
+            var counter = modal.querySelector('.gmLightboxCounter');
+
+            if (image) {
+                image.setAttribute('src', activeLink.getAttribute('href'));
+                image.setAttribute('alt', thumb ? (thumb.getAttribute('alt') || '') : '');
+            }
+
+            if (counter) {
+                counter.textContent = (index + 1) + ' / ' + links.length;
+            }
+        }
+
+        function openModal(modal, links, startIndex) {
+            if (!modal || !links.length) {
+                return;
+            }
+            modal.__gmLinks = links;
+            modal.__gmIndex = startIndex;
+            renderModal(modal);
+            modal.removeAttribute('hidden');
+            modal.classList.add('is-open');
+            document.documentElement.classList.add('gmLightboxOpen');
+        }
+
+        function stepModal(modal, delta) {
+            if (!modal) {
+                return;
+            }
+            modal.__gmIndex = (modal.__gmIndex || 0) + delta;
+            renderModal(modal);
+        }
+
+        document.addEventListener('click', function (event) {
+            var galleryItem = event.target.closest('a[data-gm-gallery]');
+            if (galleryItem) {
+                var group = galleryItem.getAttribute('data-gm-gallery');
+                var modal = document.querySelector('.gmLightbox[data-gm-lightbox="' + group + '"]');
+                var links = getGalleryLinks(group);
+                var startIndex = parseInt(galleryItem.getAttribute('data-gm-index') || '0', 10);
+                if (modal && links.length) {
+                    event.preventDefault();
+                    openModal(modal, links, startIndex);
+                }
+                return;
+            }
+
+            var closeButton = event.target.closest('.gmLightboxClose');
+            if (closeButton) {
+                closeModal(closeButton.closest('.gmLightbox'));
+                return;
+            }
+
+            var prevButton = event.target.closest('.gmLightboxPrev');
+            if (prevButton) {
+                stepModal(prevButton.closest('.gmLightbox'), -1);
+                return;
+            }
+
+            var nextButton = event.target.closest('.gmLightboxNext');
+            if (nextButton) {
+                stepModal(nextButton.closest('.gmLightbox'), 1);
+                return;
+            }
+
+            var openModalElement = event.target.classList.contains('gmLightbox') ? event.target : null;
+            if (openModalElement) {
+                closeModal(openModalElement);
+            }
+        });
+
+        document.addEventListener('keydown', function (event) {
+            var modal = getOpenModal();
+            if (!modal) {
+                return;
+            }
+
+            if (event.key === 'Escape') {
+                closeModal(modal);
+            } else if (event.key === 'ArrowLeft') {
+                stepModal(modal, -1);
+            } else if (event.key === 'ArrowRight') {
+                stepModal(modal, 1);
+            }
+        });
+    })();
+    </script>
+    
+    
+    <div class="gm-description-text">Replacing Autoshotgun
+
+Replacing Autoshotgun
+Replacing Autoshotgun</div>
     ]]></content:encoded>
-      <pubDate>Sun, 29 Nov 2026 08:18:53 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 05:10:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
